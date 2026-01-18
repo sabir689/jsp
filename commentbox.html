@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comment Box</title>
+    <style>
+        .comment {
+            border: 2px solid blue;
+            background-color: lightcyan;
+            margin: 10px;
+            padding: 10px;
+            border-radius: 10px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <h1>My awesome comment box.Write what you want</h1>
+    <section>
+        <h3>All comments here </h3>
+        <div id="comment-container">
+            <p class="comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum distinctio quo iusto
+                consequatur quaerat aperiam dicta quis inventore numquam. Reprehenderit voluptate provident nisi
+                laboriosam incidunt ipsum non dolorum sed veritatis.</p>
+            <p class="comment">Obcaecati architecto quam ullam eaque! Quos magni soluta labore quod accusantium iusto
+                repellat est autem facilis quaerat minima dolore, nisi quisquam. In doloremque voluptas molestias vitae
+                aliquid fugiat placeat voluptatibus.</p>
+            <p class="comment">Ex dolor expedita facere doloribus laboriosam modi quo dicta autem veritatis cumque fuga
+                nostrum earum error, possimus sint explicabo hic provident dolorum nobis, sed eveniet, nesciunt facilis
+                illum aspernatur! Atque?</p>
+        </div>
+        <div>
+            <textarea name="" id="comment-box" cols="60" rows="5"></textarea>
+            <button id="btn-post-comment">post</button>
+        </div>
+    </section>
+
+    <script>
+        // step-1
+        document.getElementById('btn-post-comment')
+            .addEventListener('click', function () {
+                // step-2
+                const commentBox = document.getElementById('comment-box');
+
+                const newComment = commentBox.value
+                //    step-3
+                const commentContainer = document.getElementById('comment-container')
+                console.log(commentContainer)
+                // step-4
+                const commentElement= document.createElement('p');
+                commentElement.classList.add('comment')
+                commentElement.innerText = newComment;
+                // step-5
+                commentContainer.appendChild(commentElement);
+                commentBox.value='';
+
+
+            })
+    </script>
+</body>
+
+</html>

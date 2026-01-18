@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/style.css">
+    
+</head>
+
+<body>
+    <header >
+        <h1>Ara ara ,onichan</h1>
+    </header>
+    <main>
+        <section class="page-tiltes">
+            <h1>Practicing DOM </h1>
+        <ul>
+            <li>home</li>
+            <li>blog</li>
+            <li >shop</li>
+            <li >products</li>
+            <li >About Us</li>
+            <li >Payment</li>
+        </ul>
+        </section>
+        <section id="Fruits">
+            <h1>My favorite Fruits</h1>
+        <ul>
+            <li>Mango</li>
+            <li>Banana</li>
+            <li>Grape</li>
+            <li>Apple</li>
+            <li>Lichi</li>
+            <li>Orange</li>
+        </ul>
+        </section>
+        <section>
+            <h1>Places I want to visit </h1>
+        <ul>
+            <li>Netherland</li>
+            <li>Norway</li>
+            <li>Switzerland</li>
+            <li>Vinland</li>
+            <li>Egg-island</li>
+            <li>Maldives</li>
+        </ul>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+<script src="js/dom.js"></script>
+<script>
+    const liCollection = document.getElementsByTagName('li')
+    // console.log(liCollection);
+    for (const li of liCollection) {
+        console.log(li.innerText)
+    }
+    const allHeadings = document.getElementsByTagName('h1')
+    for (const head of allHeadings) {
+        console.log(head.innerText)
+    }
+
+const someLi = document.querySelectorAll('.page-tiltes li')
+for(const li of someLi){
+    console.log(li.innerText)
+
+}
+
+
+</script>
+
+</html>
